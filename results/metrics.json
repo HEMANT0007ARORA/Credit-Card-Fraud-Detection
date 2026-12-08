@@ -1,0 +1,82 @@
+{
+  "source_rows": 284807,
+  "source_columns": 31,
+  "source_features": 30,
+  "source_fraud": 492,
+  "source_legitimate": 284315,
+  "source_fraud_rate": 0.001727485630620034,
+  "duplicate_excess_rows_removed": 1081,
+  "duplicate_groups": 773,
+  "unique_rows": 283726,
+  "unique_fraud": 473,
+  "unique_legitimate": 283253,
+  "missing_cells": 0,
+  "deduplication": "Removed exact duplicate rows, retaining the first occurrence. Duplicate feature vectors in the supplied file had consistent Class labels.",
+  "model_selection": "Highest validation PR-AUC; classification threshold selected by maximum validation F1.",
+  "best_model": "Logistic Regression",
+  "validation_results": {
+    "Logistic Regression": {
+      "validation_pr_auc": 0.8129208265918597,
+      "validation_roc_auc": 0.9749364170576486,
+      "threshold": 0.9999945384834437,
+      "validation_best_f1": 0.8767123287666241,
+      "validation_precision": 0.9142857142857143,
+      "validation_recall": 0.8421052631578947
+    },
+    "Decision Tree": {
+      "validation_pr_auc": 0.5756567789140421,
+      "validation_roc_auc": 0.9063987956984253,
+      "threshold": 0.9995143447490671,
+      "validation_best_f1": 0.7483870967736937,
+      "validation_precision": 0.7341772151898734,
+      "validation_recall": 0.7631578947368421
+    },
+    "Gaussian Naive Bayes": {
+      "validation_pr_auc": 0.20708001668763762,
+      "validation_roc_auc": 0.9628772878245924,
+      "threshold": 0.9999999999420197,
+      "validation_best_f1": 0.352941176470137,
+      "validation_precision": 0.2689655172413793,
+      "validation_recall": 0.5131578947368421
+    },
+    "Dummy Baseline": {
+      "validation_pr_auc": 0.001674156313331571,
+      "validation_roc_auc": 0.5,
+      "threshold": 0.0016631421270596528,
+      "validation_best_f1": 0.0033427163969002513,
+      "validation_precision": 0.001674156313331571,
+      "validation_recall": 1.0
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.999365594050682,
+    "balanced_accuracy": 0.8788326308171268,
+    "precision": 0.8470588235294118,
+    "recall": 0.7578947368421053,
+    "f1": 0.8,
+    "roc_auc": 0.965672924433907,
+    "pr_auc": 0.6717902308347816,
+    "threshold": 0.9999945384834437,
+    "confusion_matrix": [
+      [
+        56638,
+        13
+      ],
+      [
+        23,
+        72
+      ]
+    ],
+    "test_rows": 56746,
+    "test_fraud": 95,
+    "test_legitimate": 56651
+  },
+  "split": {
+    "development_fraction": 0.8,
+    "test_fraction": 0.2,
+    "train_fraction_within_development": 0.8,
+    "validation_fraction_within_development": 0.2,
+    "random_state": 42,
+    "stratified": true
+  }
+}

@@ -1,0 +1,30 @@
+# Local source data: never commit the raw transaction workbook/CSV.
+data/*
+!data/.gitkeep
+*.xlsx
+*.xls
+*.csv
+*.parquet
+*.npz
+
+# Local environments and Python/Jupyter artifacts
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local secrets, credentials and logs
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.log
+
+# Local editor/system files
+.vscode/
+.DS_Store
+Thumbs.db
